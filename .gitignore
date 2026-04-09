@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+env/
+
+# Data
+data/
+
+# Node
+node_modules/
+.next/
+web/.next/
+web/node_modules/
+
+# Env
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Local config
+.claude/
+.mcp.json
+CLAUDE.md
+
+# Temp
+tmp_*/
+.tmp/
+*.log
